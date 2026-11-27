@@ -6,7 +6,9 @@ export default function RootLayout({
     return (
         <html lang="en">
             <body>
+                <header>Header</header>
                 {children}
+                <footer>This is footer</footer>
             </body>
         </html>
     )
